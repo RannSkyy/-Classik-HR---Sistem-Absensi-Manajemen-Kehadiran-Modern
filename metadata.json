@@ -1,0 +1,6 @@
+{
+  "name": "Classik HR - Sistem Absensi & Manajemen Kehadiran Modern",
+  "description": "Landing page interaktif untuk aplikasi manajemen kehadiran, absensi selfie biometrik AI, geolocation, dan HRIS terintegrasi PT. Classik Creactive.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
